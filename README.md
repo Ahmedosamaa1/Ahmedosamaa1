@@ -18,6 +18,8 @@ I contributed to a team project combining WHO reports with World Bank data. One 
 
 [View my contributions](https://github.com/AhmedRahim01/Global-Disease-Outbreak-Tracker/commits?author=Ahmedosamaa1)
 
-### [Personal portfolio ↗](https://github.com/Ahmedosamaa1/Protofolio)
+### [AdaptiveLearn ↗](https://github.com/Ahmedosamaa1/AdaptiveLearn)
 
-My portfolio pairs an HTML and JavaScript interface with a Node.js server. Browse the [page](https://github.com/Ahmedosamaa1/Protofolio/blob/main/index.html) or see how the [server](https://github.com/Ahmedosamaa1/Protofolio/blob/main/server.js) fits in.
+What should a student practice after getting a Python question right? Our team built a tutor with two agents that choose the topic and difficulty together. You can compare Q-Learning and SARSA on the same learner profile and see why their recommendations differ.
+
+[Try the live demo](https://ahmedosamaa1.github.io/demo/learn.html) · [Watch the walkthrough](https://ahmedosamaa1.github.io/demo/tour.mp4)
